@@ -3,6 +3,7 @@ gh_project_init.sh
 project-dir.txt
 __TRACKER_mnn-webnotes.md
 __paste.txt
+__committer.sh
 
 # Logs & cache
 logs
